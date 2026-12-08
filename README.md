@@ -23,7 +23,7 @@ Adds a new turret: the drill turret.
 
 ## Compatibility
 
-The About metadata currently declares support for RimWorld 1.1 through 1.7. The exact compatibility of every feature with every game version has not been independently tested in this Lilly Edition.
+**Supported game version: RimWorld 1.7 only.** Legacy version folders (1.1–1.6) have been removed from this repository. This edition is maintained specifically for RimWorld 1.7.
 
 ## Installation
 
