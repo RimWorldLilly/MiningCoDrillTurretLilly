@@ -1,68 +1,43 @@
-# [MiningCo. DrillTurret (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3258344832)
+# MiningCo. Drill Turret (Lilly Edition)
 
-![Image](https://img.litet.net/logos/Info.png)
+This repository contains the Lilly Edition of **MiningCo. Drill Turret**, based on Rikiki's original mod and subsequent continuation work.
 
-Update of Rikikis mod https://steamcommunity.com/sharedfiles/filedetails/?id=974398773
+- Original project and author: [MiningCo. Drill Turret by Rikiki](https://steamcommunity.com/sharedfiles/filedetails/?id=974398773)
+- Continued Workshop page: [MiningCo. DrillTurret (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3258344832)
 
-- Added mod setting to reduce power draw to 25W while idle (no target in range), ramping up to full power while actively drilling
-- Added gizmo to control power draw and efficiency
-- Added global settings for unmanned operation, unlimited map range, ignoring walls, drill damage, drill interval, and target search interval
-- Added a designated-only mining mode that includes both Mine and MineVein designations
-- Added designated-target priority and numeric text fields alongside the sliders
-
-Supported languages: English, French, German, Korean, and Simplified Chinese.
-
-![Image](https://img.litet.net/logos/Notice.png)
-	
-![Image](https://img.litet.net/logos/OriginalDescription.png)
-
-# MiningCo.: drill turret
-
+## Description
 
 MiningCo. expeditions often carry one jewel of technology: the drill turret. This device can automatically drill nearby ores and natural rocks.
-
-![Image](https://img.litet.net/NljwbRW.png)
 
 ## Features
 
 Adds a new turret: the drill turret.
 
+- Automatically drills nearby ores and natural rocks.
+- Mining mode can be switched (only ores, only rocks, both, or only mining-designated targets, including Mine and MineVein).
+- Manning the turret improves its drilling speed (a level 20 miner using the drill turret mines 2x faster).
+- Drill efficiency and resource yield can be improved through research.
+- Global mod settings can allow unmanned drilling, remove the range limit, ignore walls, and adjust damage and drilling/search intervals.
+- Damage and interval settings can be adjusted with sliders or numeric text fields.
+- A gizmo controls power draw and efficiency.
 
-- automatically drill nearby ores and natural rocks.
-- mining mode can be switched (only ores, only rocks, both, or only mining-designated targets, including Mine and MineVein).
-- manning the turret will improves its drilling speed (level 20 miner using drill turret mines 2x faster).
-- drill efficiency and yield resources can be improved via one additional research.
-- global mod settings can allow unmanned drilling, remove the range limit, ignore walls, and adjust damage and drilling/search intervals.
-- damage and interval settings can be adjusted with either sliders or numeric text fields.
+## Compatibility
 
+The About metadata currently declares support for RimWorld 1.1 through 1.7. The exact compatibility of every feature with every game version has not been independently tested in this Lilly Edition.
 
+## Installation
 
-## Technical support
+1. Download or clone this repository.
+2. Place the mod folder inside `RimWorld/Mods/`.
+3. Enable **MiningCo. Drill Turret (Lilly Edition)** in the RimWorld mod list.
 
-MiningCo. is continuously trying to improve its product to raise its customers satisfaction.
-Any constructive criticism is always welcome! :)
+This edition uses the package ID `lilly.miningcodrillturret`. It is a separately packaged edition and is not identified as the original Workshop distribution. Avoid enabling multiple editions simultaneously unless separate mod identities are intended.
 
-## Modders note
+## Credits and license
 
-You may be interrested in the drawing of dynamic transparent textures.
+- Original mod: **Rikiki** — MiningCo. Drill Turret.
+- Continued work: the authors of the continued distribution linked above.
+- Lilly Edition: independently packaged and maintained in this repository by Lilly.
+- License: **Creative Commons Attribution 4.0 International (CC BY 4.0)**. See [LICENSE.md](LICENSE.md).
 
-## License
-
-You are free to get inspiration from this little work and include it in any other mod/modpack. Just put a link to this thread so people can use it as a standalone version too.
-So this is basically licensed under http://creativecommons.org/licenses/by/4.0
-
-![Image](https://img.litet.net/logos/ReportingIssues.png)
-
-
-
--  See if the the error persists if you just have this mod and its requirements active.
--  If not, try adding your other mods until it happens again.
--  Always post your log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404)
--  For best support, please use the Discord-channel for error-reporting.
--  Do not report errors by making a discussion-thread, I get no notification of that.
--  If you have the solution for a problem, please post it to the GitHub repository.
--  Use [RimSort](https://github.com/RimSort/RimSort/releases/latest) to sort your mods
-
- 
-
-[![Image](https://img.shields.io/github/v/release/emipa606/MiningCoDrillTurret?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3258344832) | mining efficiency
+The original author permits reuse and inclusion in other mods or modpacks subject to attribution and a link to the original discussion/thread. When redistributing this mod or adapted material, provide appropriate credit, link to the CC BY 4.0 license, indicate that changes were made, and retain the original project link. Do not imply that the original author endorses this Lilly Edition.
