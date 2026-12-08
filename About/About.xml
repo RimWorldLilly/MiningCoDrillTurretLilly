@@ -19,6 +19,20 @@ Features:
 - Configure unmanned operation, mining range, wall handling, drill damage, and drilling/search intervals.
 - Control turret power draw and efficiency.
 
-This edition is based on Rikiki's original MiningCo. Drill Turret and subsequent continuation work. The original attribution and Creative Commons Attribution 4.0 International license terms are preserved in LICENSE.md. Please retain attribution and link to the original work when redistributing.</description>
+Version:
+- This Lilly Edition is maintained for RimWorld 1.7 only.
+- Package ID: lilly.miningcodrillturret.
+
+Project history and attribution:
+- Original mod: MiningCo. DrillTurret by Rikiki.
+- Original Steam Workshop page: https://steamcommunity.com/sharedfiles/filedetails/?id=974398773
+- Original discussion and changelog thread: https://ludeon.com/forums/index.php?topic=14711.msg153947#msg153947
+- Continued edition by Mlie: https://steamcommunity.com/sharedfiles/filedetails/?id=3258344832
+- Lilly Edition repository: https://github.com/RimWorldLilly/MiningCoDrillTurretLilly
+
+This Lilly Edition is a separately packaged adaptation based on Rikiki's original work and subsequent continuation work. It is not the original Workshop release and does not imply endorsement by the original author or the continuation author.
+
+License:
+The original work is distributed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. Attribution and the original project link are retained. See LICENSE.md for the license text and attribution details. Changes have been made for this Lilly Edition.</description>
   <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>
