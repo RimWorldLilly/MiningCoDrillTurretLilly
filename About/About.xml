@@ -10,30 +10,37 @@
   </supportedVersions>
   <modDependencies />
   <loadAfter />
-  <description>MiningCo. Drill Turret adds an automated drill turret that can mine nearby ores and natural rocks.
+  <description>[한국어]
+MiningCo. Drill Turret (Lilly Edition)은 전력을 사용하는 자동 드릴 포탑을 추가합니다. 연구를 완료하고 생산 탭에서 포탑을 건설한 뒤, 포탑을 선택해 채굴 대상을 지정하거나 자동 채굴 모드를 선택할 수 있습니다.
 
-Features:
-- Automatically drill nearby ores and natural rocks.
-- Switch between mining ores, natural rocks, both, or designated targets.
-- Allow a pawn to man the turret to improve drilling speed.
-- Improve drill efficiency and resource yield through research.
-- Configure unmanned operation, mining range, wall handling, drill damage, and drilling/search intervals.
-- Control turret power draw and efficiency.
+[사용 방법]
+1. 하이테크 연구 작업대에서 마이크로전자공학 기초 연구를 완료한 뒤 '드릴 포탑' 연구를 진행합니다. 연구에는 산업용 연구 시설이 필요합니다.
+2. 건축 > 생산에서 드릴 포탑을 선택해 배치합니다. 포탑은 3×3 공간을 차지하며 강철 150개와 산업용 부품 4개가 필요하고 전력을 사용합니다.
+3. 포탑을 선택해 '광석과 암석', '암석만', '광석만', '채굴 표시 대상만' 모드를 전환합니다. '대상 지정'을 사용하면 사거리와 시야가 허용되는 특정 암석을 지정할 수 있습니다.
+4. 폰 없이 자동 채굴하려면 '폰 없이 자동 채굴 허용'을 켭니다. 이 옵션을 끄면 폰이 포탑의 상호작용 위치에서 조작해야 채굴합니다.
+5. 저전력·중전력·고전력 모드로 소비 전력과 채굴 속도를 조절합니다. '효율적인 채굴' 연구를 완료하면 채굴 효율이 향상됩니다.
 
-Version:
-- This Lilly Edition is maintained for RimWorld 1.7 only.
-- Package ID: lilly.miningcodrillturret.
+[적용 범위 및 주의]
+포탑은 전력이 필요하며, 자동 검색 범위와 벽 통과 여부는 포탑의 설정에 따라 달라집니다. '채굴 표시 대상 우선'을 켜면 플레이어가 채굴 표시한 암석을 먼저 찾습니다. 원작 MiningCo. DrillTurret의 Lilly Edition이며 RimWorld 1.7을 대상으로 합니다.
 
-Project history and attribution:
-- Original mod: MiningCo. DrillTurret by Rikiki.
-- Original Steam Workshop page: https://steamcommunity.com/sharedfiles/filedetails/?id=974398773
-- Original discussion and changelog thread: https://ludeon.com/forums/index.php?topic=14711.msg153947#msg153947
-- Continued edition by Mlie: https://steamcommunity.com/sharedfiles/filedetails/?id=3258344832
-- Lilly Edition repository: https://github.com/RimWorldLilly/MiningCoDrillTurretLilly
+[English]
+MiningCo. Drill Turret (Lilly Edition) adds a powered automated drill turret. Research and build the turret, then select it to choose automatic mining behavior or designate a specific rock.
 
-This Lilly Edition is a separately packaged adaptation based on Rikiki's original work and subsequent continuation work. It is not the original Workshop release and does not imply endorsement by the original author or the continuation author.
+[How to use]
+1. Research **Microelectronics Basics**, then complete the **Drill Turret** project at a Hi-tech Research Bench.
+2. Open **Architect > Production** and place the Drill Turret. It occupies a 3×3 footprint, costs 150 Steel and 4 Industrial Components, and requires power.
+3. Select the turret and switch between **Ores and rocks**, **Rocks only**, **Ores only**, and **Designated only**. Use **Set target** to order it to drill a specific rock within range and line of sight.
+4. Enable **Allow unmanned drilling** to let the turret work without a pawn operator. When disabled, a pawn must operate it at the interaction cell.
+5. Choose low, medium, or high power to trade power draw for drilling speed. The **Efficient Drilling** research improves drilling efficiency.
 
-License:
-The original work is distributed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. Attribution and the original project link are retained. See LICENSE.md for the license text and attribution details. Changes have been made for this Lilly Edition.</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.7.72</modVersion>
+[Scope and requirements]
+The turret requires power. Search range and wall handling depend on its turret controls. Enable **Prioritize designated targets** to prefer rocks marked for mining by the player. This Lilly Edition targets RimWorld 1.7.
+
+[Original project and license]
+Original mod: MiningCo. DrillTurret by Rikiki.
+Original Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=974398773
+Continued edition by Mlie: https://steamcommunity.com/sharedfiles/filedetails/?id=3258344832
+This is a separately packaged adaptation based on the original work and the subsequent continuation. The original work is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0); see the repository's LICENSE.md for attribution and terms.
+Lilly Edition source: https://github.com/RimWorldLilly/MiningCoDrillTurretLilly</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.73</modVersion>
 </ModMetaData>
