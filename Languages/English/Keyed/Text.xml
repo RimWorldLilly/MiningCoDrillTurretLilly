@@ -14,7 +14,7 @@
   <MCDT.IdleDrill>Idle drill turret</MCDT.IdleDrill>
   <MCDT.IdleDrillTT>You have an idle drill turret. You should maybe move it or designate more rocks to drill.</MCDT.IdleDrillTT>
   <MCDT.EnableIdlePowerDraw>Reduce power draw while idle</MCDT.EnableIdlePowerDraw>
-  <MCDT.EnableIdlePowerDrawTT>When enabled, drill turrets only draw 25W while idle (no target in range), ramping up to full power while actively drilling.</MCDT.EnableIdlePowerDrawTT>
+  <MCDT.EnableIdlePowerDrawTT>When enabled, the turret uses the idle power consumption configured below while it has no target.</MCDT.EnableIdlePowerDrawTT>
   <MCDT.AllowUnmannedDrilling>Allow unmanned drilling</MCDT.AllowUnmannedDrilling>
   <MCDT.AllowUnmannedDrillingTT>When disabled, a pawn must operate the turret for it to drill. Operators retain their existing speed bonus.</MCDT.AllowUnmannedDrillingTT>
   <MCDT.UnlimitedRange>Remove range limit</MCDT.UnlimitedRange>
@@ -30,9 +30,30 @@
   <MCDT.DrillIntervalTicks>Drilling interval: {0} ticks</MCDT.DrillIntervalTicks>
   <MCDT.TargetSearchIntervalTicks>Target search interval: {0} ticks</MCDT.TargetSearchIntervalTicks>
   <MCDT.PowerModeLow>Low power</MCDT.PowerModeLow>
-  <MCDT.PowerModeLowTT>Draws 500W and mines at half speed. Click to switch mode.</MCDT.PowerModeLowTT>
+  <MCDT.PowerModeLowTT>Uses the low-power consumption and speed multiplier configured in mod options. Click to switch mode.</MCDT.PowerModeLowTT>
   <MCDT.PowerModeMedium>Medium power</MCDT.PowerModeMedium>
-  <MCDT.PowerModeMediumTT>Draws 1000W and mines at normal speed. Click to switch mode.</MCDT.PowerModeMediumTT>
+  <MCDT.PowerModeMediumTT>Uses the medium-power consumption and speed multiplier configured in mod options. Click to switch mode.</MCDT.PowerModeMediumTT>
   <MCDT.PowerModeHigh>High power</MCDT.PowerModeHigh>
-  <MCDT.PowerModeHighTT>Draws 1500W and mines at 1.5x speed. Click to switch mode.</MCDT.PowerModeHighTT>
+  <MCDT.PowerModeHighTT>Uses the high-power consumption and speed multiplier configured in mod options. Click to switch mode.</MCDT.PowerModeHighTT>
+
+  <MCDT.GeneralSettings>General settings</MCDT.GeneralSettings>
+  <MCDT.DrillDamageSettings>Drill damage and timing</MCDT.DrillDamageSettings>
+  <MCDT.PowerSettings>Power consumption and speed</MCDT.PowerSettings>
+  <MCDT.EfficiencySettings>Drilling efficiency and yield</MCDT.EfficiencySettings>
+  <MCDT.OperatorSettings>Operator settings</MCDT.OperatorSettings>
+  <MCDT.UpdateIntervalTicks>Status update interval: {0} ticks</MCDT.UpdateIntervalTicks>
+  <MCDT.OperateJobDurationTicks>Operator job duration: {0} ticks</MCDT.OperateJobDurationTicks>
+  <MCDT.IdlePowerConsumptionWatts>Idle power consumption: {0} W</MCDT.IdlePowerConsumptionWatts>
+  <MCDT.LowPowerWattage>Low power consumption: {0} W</MCDT.LowPowerWattage>
+  <MCDT.MediumPowerWattage>Medium power consumption: {0} W</MCDT.MediumPowerWattage>
+  <MCDT.HighPowerWattage>High power consumption: {0} W</MCDT.HighPowerWattage>
+  <MCDT.LowPowerSpeedMultiplier>Low power speed multiplier: {0}x</MCDT.LowPowerSpeedMultiplier>
+  <MCDT.MediumPowerSpeedMultiplier>Medium power speed multiplier: {0}x</MCDT.MediumPowerSpeedMultiplier>
+  <MCDT.HighPowerSpeedMultiplier>High power speed multiplier: {0}x</MCDT.HighPowerSpeedMultiplier>
+  <MCDT.BaseDrillEfficiency>Base drilling efficiency: {0}</MCDT.BaseDrillEfficiency>
+  <MCDT.OperatorEfficiencyBonus>Operator efficiency bonus: {0}</MCDT.OperatorEfficiencyBonus>
+  <MCDT.ResearchEfficiencyBonus>Research efficiency bonus: {0}</MCDT.ResearchEfficiencyBonus>
+  <MCDT.UnresearchedYieldMultiplier>Yield multiplier before efficient-drilling research: {0}</MCDT.UnresearchedYieldMultiplier>
+  <MCDT.OperatorMiningSkillLevelDivisor>Operator mining-skill divisor: {0}</MCDT.OperatorMiningSkillLevelDivisor>
+  <MCDT.MiningExperiencePerWorkTick>Mining experience per work tick: {0}</MCDT.MiningExperiencePerWorkTick>
 </LanguageData>
