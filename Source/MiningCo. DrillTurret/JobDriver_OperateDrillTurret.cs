@@ -25,9 +25,9 @@ public class JobDriver_OperateDrillTurret : JobDriver
             tickAction = delegate
             {
                 var actor = GetActor();
-                var operatorEfficiency = actor.skills.GetSkill(SkillDefOf.Mining).Level / 20f;
+                var operatorEfficiency = actor.skills.GetSkill(SkillDefOf.Mining).Level / (float)DrillTurretMod.Settings.OperatorMiningSkillLevelDivisor;
                 ((Building_DrillTurret)TargetThingA).SetOperatorEfficiency(operatorEfficiency);
-                GetActor().skills.Learn(SkillDefOf.Mining, 0.11f);
+                GetActor().skills.Learn(SkillDefOf.Mining, DrillTurretMod.Settings.MiningExperiencePerWorkTick);
             },
             defaultCompleteMode = ToilCompleteMode.Never
         };
