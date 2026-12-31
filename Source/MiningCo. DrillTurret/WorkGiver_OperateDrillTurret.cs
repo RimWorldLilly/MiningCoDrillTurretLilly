@@ -48,6 +48,6 @@ public class WorkGiver_OperateDrillTurret : WorkGiver_Scanner
 
     public override Job JobOnThing(Pawn pawn, Thing t, bool forced = false)
     {
-        return JobMaker.MakeJob(Util_DrillTurret.OperateDrillTurretJobDef, t, 1500, true);
+        return JobMaker.MakeJob(Util_DrillTurret.OperateDrillTurretJobDef, t, DrillTurretMod.Settings.OperateJobDurationTicks, true);
     }
 }
