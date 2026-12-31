@@ -11,11 +11,7 @@ namespace DrillTurret;
 [StaticConstructorOnStartup]
 internal class Building_DrillTurret : Building
 {
-    private const int UpdatePeriodInTicks = 30;
-
     public const int DrillPeriodInTicks = 30;
-
-    private const float IdlePowerConsumption = 25f;
 
     private static readonly Material turretTopOnTexture = MaterialPool.MatFrom("Things/Building/DrillTurret_On");
 
@@ -126,17 +122,17 @@ internal class Building_DrillTurret : Building
 
     private float computeDrillEfficiency()
     {
-        var num = 0.25f;
+        var num = DrillTurretMod.Settings.BaseDrillEfficiency;
         if (isManned)
         {
             isManned = false;
-            num += 0.5f * operatorEfficiency;
+            num += DrillTurretMod.Settings.OperatorEfficiencyBonus * operatorEfficiency;
         }
 
         var isFinished = Util_DrillTurret.ResearchDrillTurretEfficientDrillingDef.IsFinished;
         if (isFinished)
         {
-            num += 0.25f;
+            num += DrillTurretMod.Settings.ResearchEfficiencyBonus;
         }
 
         num *= getPowerModeSpeedMultiplier();
@@ -148,9 +144,9 @@ internal class Building_DrillTurret : Building
     {
         return powerMode switch
         {
-            PowerMode.Low => 0.5f,
-            PowerMode.Medium => 1f,
-            PowerMode.High => 1.5f,
+            PowerMode.Low => DrillTurretMod.Settings.LowPowerSpeedMultiplier,
+            PowerMode.Medium => DrillTurretMod.Settings.MediumPowerSpeedMultiplier,
+            PowerMode.High => DrillTurretMod.Settings.HighPowerSpeedMultiplier,
             _ => 1f
         };
     }
@@ -159,16 +155,16 @@ internal class Building_DrillTurret : Building
     {
         return powerMode switch
         {
-            PowerMode.Low => 500,
-            PowerMode.Medium => 1000,
-            _ => 1500
+            PowerMode.Low => DrillTurretMod.Settings.LowPowerWattage,
+            PowerMode.Medium => DrillTurretMod.Settings.MediumPowerWattage,
+            _ => DrillTurretMod.Settings.HighPowerWattage
         };
     }
 
     private void updatePowerConsumption()
     {
         var idle = DrillTurretMod.Settings.EnableIdlePowerDraw && !TargetPosition.IsValid;
-        powerComp.PowerOutput = -(idle ? IdlePowerConsumption : getPowerModeWattage());
+        powerComp.PowerOutput = -(idle ? DrillTurretMod.Settings.IdlePowerConsumptionWatts : getPowerModeWattage());
     }
 
     protected override void Tick()
@@ -182,7 +178,7 @@ internal class Building_DrillTurret : Building
 
         if (Find.TickManager.TicksGame >= nextUpdateTick)
         {
-            nextUpdateTick = Find.TickManager.TicksGame + UpdatePeriodInTicks;
+            nextUpdateTick = Find.TickManager.TicksGame + DrillTurretMod.Settings.UpdateIntervalTicks;
             if (TargetPosition.IsValid && !isValidTargetAt(TargetPosition))
             {
                 resetTarget();
@@ -386,7 +382,7 @@ internal class Building_DrillTurret : Building
                 var num = edifice.def.building.mineableYield;
                 if (!Util_DrillTurret.ResearchDrillTurretEfficientDrillingDef.IsFinished)
                 {
-                    num = Mathf.RoundToInt(num * 0.75f);
+                    num = Mathf.RoundToInt(num * DrillTurretMod.Settings.UnresearchedYieldMultiplier);
                 }
 
                 var thing = ThingMaker.MakeThing(edifice.def.building.mineableThing);
