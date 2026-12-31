@@ -14,7 +14,7 @@
   <MCDT.IdleDrill>유휴 상태인 드릴 포탑</MCDT.IdleDrill>
   <MCDT.IdleDrillTT>작동하지 않는 드릴 포탑이 있습니다. 위치를 옮기거나 채굴할 암석을 더 지정해 보세요.</MCDT.IdleDrillTT>
   <MCDT.EnableIdlePowerDraw>유휴 시 전력 소비 감소</MCDT.EnableIdlePowerDraw>
-  <MCDT.EnableIdlePowerDrawTT>활성화하면 대상이 없을 때 25W만 소비하고, 채굴 중에는 최대 전력으로 증가합니다.</MCDT.EnableIdlePowerDrawTT>
+  <MCDT.EnableIdlePowerDrawTT>활성화하면 대상이 없을 때 아래에서 설정한 유휴 전력만 소비합니다.</MCDT.EnableIdlePowerDrawTT>
   <MCDT.AllowUnmannedDrilling>폰 없이 자동 채굴 허용</MCDT.AllowUnmannedDrilling>
   <MCDT.AllowUnmannedDrillingTT>비활성화하면 폰이 포탑을 조작해야 채굴합니다. 조작 폰의 기존 속도 보너스는 유지됩니다.</MCDT.AllowUnmannedDrillingTT>
   <MCDT.UnlimitedRange>사거리 제한 해제</MCDT.UnlimitedRange>
@@ -30,9 +30,30 @@
   <MCDT.DrillIntervalTicks>채굴 간격: {0}틱</MCDT.DrillIntervalTicks>
   <MCDT.TargetSearchIntervalTicks>대상 검색 간격: {0}틱</MCDT.TargetSearchIntervalTicks>
   <MCDT.PowerModeLow>저전력</MCDT.PowerModeLow>
-  <MCDT.PowerModeLowTT>500W를 소비하며 채굴 속도가 절반이 됩니다. 클릭하여 모드를 변경합니다.</MCDT.PowerModeLowTT>
+  <MCDT.PowerModeLowTT>모드 옵션에서 설정한 저전력 소비량과 채굴 속도 배율을 사용합니다. 클릭하여 모드를 변경합니다.</MCDT.PowerModeLowTT>
   <MCDT.PowerModeMedium>중전력</MCDT.PowerModeMedium>
-  <MCDT.PowerModeMediumTT>1000W를 소비하며 기본 속도로 채굴합니다. 클릭하여 모드를 변경합니다.</MCDT.PowerModeMediumTT>
+  <MCDT.PowerModeMediumTT>모드 옵션에서 설정한 중전력 소비량과 채굴 속도 배율을 사용합니다. 클릭하여 모드를 변경합니다.</MCDT.PowerModeMediumTT>
   <MCDT.PowerModeHigh>고전력</MCDT.PowerModeHigh>
-  <MCDT.PowerModeHighTT>1500W를 소비하며 1.5배 빠르게 채굴합니다. 클릭하여 모드를 변경합니다.</MCDT.PowerModeHighTT>
+  <MCDT.PowerModeHighTT>모드 옵션에서 설정한 고전력 소비량과 채굴 속도 배율을 사용합니다. 클릭하여 모드를 변경합니다.</MCDT.PowerModeHighTT>
+
+  <MCDT.GeneralSettings>일반 설정</MCDT.GeneralSettings>
+  <MCDT.DrillDamageSettings>채굴 피해 및 작동 간격</MCDT.DrillDamageSettings>
+  <MCDT.PowerSettings>전력 소비량 및 속도</MCDT.PowerSettings>
+  <MCDT.EfficiencySettings>채굴 효율 및 수율</MCDT.EfficiencySettings>
+  <MCDT.OperatorSettings>조작 폰 설정</MCDT.OperatorSettings>
+  <MCDT.UpdateIntervalTicks>상태 갱신 간격: {0}틱</MCDT.UpdateIntervalTicks>
+  <MCDT.OperateJobDurationTicks>조작 작업 지속 시간: {0}틱</MCDT.OperateJobDurationTicks>
+  <MCDT.IdlePowerConsumptionWatts>유휴 상태 전력 소비량: {0}W</MCDT.IdlePowerConsumptionWatts>
+  <MCDT.LowPowerWattage>저전력 소비량: {0}W</MCDT.LowPowerWattage>
+  <MCDT.MediumPowerWattage>중전력 소비량: {0}W</MCDT.MediumPowerWattage>
+  <MCDT.HighPowerWattage>고전력 소비량: {0}W</MCDT.HighPowerWattage>
+  <MCDT.LowPowerSpeedMultiplier>저전력 채굴 속도 배율: {0}배</MCDT.LowPowerSpeedMultiplier>
+  <MCDT.MediumPowerSpeedMultiplier>중전력 채굴 속도 배율: {0}배</MCDT.MediumPowerSpeedMultiplier>
+  <MCDT.HighPowerSpeedMultiplier>고전력 채굴 속도 배율: {0}배</MCDT.HighPowerSpeedMultiplier>
+  <MCDT.BaseDrillEfficiency>기본 채굴 효율: {0}</MCDT.BaseDrillEfficiency>
+  <MCDT.OperatorEfficiencyBonus>조작 폰 효율 보너스: {0}</MCDT.OperatorEfficiencyBonus>
+  <MCDT.ResearchEfficiencyBonus>연구 완료 효율 보너스: {0}</MCDT.ResearchEfficiencyBonus>
+  <MCDT.UnresearchedYieldMultiplier>효율 채굴 연구 전 수율 배율: {0}</MCDT.UnresearchedYieldMultiplier>
+  <MCDT.OperatorMiningSkillLevelDivisor>조작 폰 채굴 기술 나눗수: {0}</MCDT.OperatorMiningSkillLevelDivisor>
+  <MCDT.MiningExperiencePerWorkTick>틱당 채굴 경험치: {0}</MCDT.MiningExperiencePerWorkTick>
 </LanguageData>
